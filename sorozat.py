@@ -7,12 +7,12 @@ def masidik_feladat(lista):
     i = 0
 
 
-def paratlanok_szama(): 
+def paratlanok_szama(lista): 
     print("2/D")
     i = 0
 
 
-def konzol_kiir():
+def konzol_kiir(lista):
     print("2/E")
     i = 0
 

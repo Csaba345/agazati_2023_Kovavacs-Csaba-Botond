@@ -12,5 +12,5 @@ def elso_feladat(lista):
     elif i < 5:
         print("Köszönjük az értékelést")
 
-    elif i > 5:
+    else:
         print("5 pont feletti értékelés nem elfogadható!")
